@@ -1,4 +1,4 @@
-
+// Rama natalia: cambio de prueba para el taller de Git
 var LLAVE_USUARIOS = 'usuariosBoda';
 var LLAVE_SESION = 'sesionBoda';
 
