@@ -1,0 +1,418 @@
+
+
+/* 1. VARIABLES DE COLOR */
+:root {
+  /* Mis colores */
+  --vino: #7b2d3f;
+  --vino-osc: #5e2030;
+  --rosa: #e8b4bc;
+  --rosa-claro: #fbeef0;
+  --marfil: #fffaf5;
+  --dorado: #b8924a;
+  --salvia: #8a9a7b;
+  --texto: #3a2c30;
+
+  --bs-primary: #7b2d3f;
+  --bs-primary-rgb: 123, 45, 63;
+  --bs-link-color: #7b2d3f;
+  --bs-link-color-rgb: 123, 45, 63;
+  --bs-link-hover-color: #b8924a;
+  --bs-link-hover-color-rgb: 184, 146, 74;
+  --bs-focus-ring-color: rgba(123, 45, 63, 0.25);
+
+  /* Color del texto y del fondo de toda la página */
+  --bs-body-color: #3a2c30;
+  --bs-body-color-rgb: 58, 44, 48;
+  --bs-body-bg: #fffaf5;
+  --bs-body-bg-rgb: 255, 250, 245;
+  --bs-body-font-family: 'Poppins', sans-serif;
+}
+
+
+/*2. ESTILOS GENERALES */
+
+/* La barra de navegación es "fixed-top" (queda fija arriba),
+   por eso le doy espacio al body para que no tape el contenido */
+body {
+  padding-top: 70px;
+  font-weight: 300;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Clases pequeñas que uso en varias partes del HTML */
+.text-vino { color: var(--vino) !important; }
+.text-dorado { color: var(--dorado) !important; }
+.letra-ancha { letter-spacing: 0.25em; }
+
+/* Cuando se selecciona un texto con el mouse, sale rosa (el normal es azul) */
+::selection {
+  background: var(--rosa);
+  color: var(--texto);
+}
+
+/* Cuando el navegador autocompleta un campo, lo pinta de otro color.
+   Con esto lo dejo blanco para que se vea igual que los demás */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+  -webkit-text-fill-color: var(--texto);
+}
+
+
+/* 3. BARRA DE NAVEGACIÓN*/
+.navbar-brand {
+  color: var(--vino) !important;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: var(--texto);
+  transition: color 0.2s;
+}
+
+/* El enlace de la página donde estoy (clase "active") y el hover quedan en vino */
+.nav-link:hover,
+.nav-link.active {
+  color: var(--vino);
+}
+
+/* Bordes de enfoque (cuando se navega con el teclado):
+  los pongo en vino */
+.nav-link:focus-visible,
+.navbar-toggler:focus,
+.btn-close:focus,
+.dropdown-item:focus-visible {
+  box-shadow: 0 0 0 0.25rem rgba(123, 45, 63, 0.25);
+  outline: 0;
+}
+
+/* Menú desplegable de "Sitios de interés"*/
+.dropdown-menu {
+  --bs-dropdown-link-hover-bg: var(--rosa-claro);
+  --bs-dropdown-link-active-bg: var(--vino);
+  --bs-dropdown-link-active-color: #ffffff;
+  border: 0;
+  box-shadow: 0 0.5rem 1.5rem rgba(58, 44, 48, 0.15);
+}
+
+
+/* 4. BOTONES */
+.btn-boda {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: var(--vino);
+  --bs-btn-border-color: var(--vino);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--vino-osc);
+  --bs-btn-hover-border-color: var(--vino-osc);
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: var(--vino-osc);
+  --bs-btn-active-border-color: var(--vino-osc);
+  --bs-btn-focus-shadow-rgb: 123, 45, 63;
+}
+
+/* Botón con solo el borde vino (se rellena al pasar el mouse) */
+.btn-boda-outline {
+  --bs-btn-color: var(--vino);
+  --bs-btn-border-color: var(--vino);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--vino);
+  --bs-btn-hover-border-color: var(--vino);
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: var(--vino-osc);
+  --bs-btn-active-border-color: var(--vino-osc);
+  --bs-btn-focus-shadow-rgb: 123, 45, 63;
+}
+
+/* Botón blanco, para usarlo encima de fondos oscuros (portada) */
+.btn-claro {
+  --bs-btn-color: var(--vino);
+  --bs-btn-bg: #ffffff;
+  --bs-btn-border-color: #ffffff;
+  --bs-btn-hover-color: var(--vino);
+  --bs-btn-hover-bg: var(--rosa);
+  --bs-btn-hover-border-color: var(--rosa);
+  --bs-btn-focus-shadow-rgb: 232, 180, 188;
+}
+
+/* 5. FORMULARIOS */
+
+/* Cuando el usuario hace clic dentro de un campo */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--vino);
+  box-shadow: 0 0 0 0.25rem rgba(123, 45, 63, 0.2);
+}
+
+.form-check-input:checked {
+  background-color: var(--vino);
+  border-color: var(--vino);
+}
+
+.form-label {
+  font-weight: 400;
+}
+
+
+/* 6. SECCIONES DE LA PÁGINA */
+
+/* Espacio arriba y abajo de cada sección */
+.seccion {
+  padding: 4.5rem 0;
+}
+
+/* Sección con fondo rosa claro (se alternan para que no se vea todo igual) */
+.seccion-alt {
+  background: var(--rosa-claro);
+}
+
+/* Portada de index.html: una imagen de fondo con un degradado encima */
+.hero {
+  min-height: 82vh;
+  background: linear-gradient(135deg, rgba(94, 32, 48, 0.88), rgba(184, 146, 74, 0.55)),
+              url('../img/slide1.svg') center / cover no-repeat;
+}
+
+/* Franja de título que aparece al inicio de las demás páginas */
+.encabezado {
+  padding: 4.5rem 0;
+  background: linear-gradient(135deg, var(--vino-osc), var(--vino) 60%, var(--dorado));
+}
+
+/* Franja final con el llamado a contactarnos */
+.llamado {
+  background: linear-gradient(135deg, var(--vino), var(--vino-osc));
+}
+
+
+/* 7. TARJETAS Y OTROS COMPONENTES */
+
+/* Las tarjetas (cards) suben un poquito cuando se pasa el mouse */
+.card {
+  border-radius: 1rem;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.8rem 1.6rem rgba(58, 44, 48, 0.12) !important;
+}
+
+/* Círculo con un ícono dentro (beneficios, misión, visión) */
+.icono {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.6rem;
+  background: var(--rosa-claro);
+  color: var(--vino);
+}
+
+/* Pasos de "Cómo trabajamos" */
+.paso {
+  text-align: center;
+  padding: 1rem;
+}
+
+.numero {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  font: 700 1.5rem 'Playfair Display', serif;
+  color: #ffffff;
+  background: var(--dorado);
+}
+
+/* Lista de objetivos con el chulito verde */
+.lista-check li {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.lista-check i {
+  color: var(--salvia);
+  font-size: 1.2rem;
+}
+
+/* Precio de los planes */
+.precio {
+  font: 700 1.5rem 'Playfair Display', serif;
+  color: var(--dorado);
+}
+
+/* Plan destacado ("Más popular") */
+.borde-dorado {
+  border: 2px solid var(--dorado) !important;
+  position: relative;
+}
+
+.etiqueta {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--dorado);
+  color: #ffffff;
+  font-size: 0.8rem;
+  padding: 0.2rem 1rem;
+  border-radius: 2rem;
+}
+
+/* Tarjetas de enlaces en "Sitios de interés" */
+.enlace-sitio {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  height: 100%;
+  padding: 1rem 1.25rem;
+  background: #ffffff;
+  border-radius: 0.75rem;
+  text-decoration: none;
+  color: var(--texto);
+  box-shadow: 0 0.15rem 0.5rem rgba(58, 44, 48, 0.08);
+  transition: transform 0.2s, color 0.2s;
+}
+
+.enlace-sitio:hover {
+  transform: translateY(-3px);
+  color: var(--vino);
+}
+
+.enlace-sitio i {
+  font-size: 1.3rem;
+  color: var(--dorado);
+}
+
+/* 8. CARRUSEL Y GALERÍA*/
+
+/* Todas las imágenes del carrusel con la misma altura */
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+}
+
+/* Cuadro con el texto sobre la imagen del carrusel */
+.carousel-caption {
+  background: rgba(94, 32, 48, 0.65);
+  border-radius: 0.75rem;
+  left: 10%;
+  right: 10%;
+  bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+}
+
+/* Galería de imágenes de Servicios */
+.galeria {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(58, 44, 48, 0.12);
+}
+
+.galeria img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+/* Al pasar el mouse la imagen se agranda (zoom) */
+.galeria:hover img {
+  transform: scale(1.07);
+}
+
+/* Texto que aparece abajo de cada foto de la galería */
+.galeria figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.6rem 1rem;
+  color: #ffffff;
+  background: linear-gradient(transparent, rgba(94, 32, 48, 0.85));
+}
+
+
+/*9. TABLAS (listado.html) */
+.table-boda > thead > tr > th {
+  background: var(--vino);
+  color: #ffffff;
+  border-color: var(--vino);
+}
+
+/* Colores de las filas alternas y del hover */
+.table-boda {
+  --bs-table-striped-bg: var(--rosa-claro);
+  --bs-table-hover-bg: #f6dde1;
+}
+
+
+/*10. PIE DE PÁGINA*/
+.pie {
+  background: var(--vino-osc);
+  color: #f4e4e7;
+}
+
+.pie a {
+  color: #f4e4e7;
+  text-decoration: none;
+}
+
+.pie a:hover {
+  color: var(--rosa);
+}
+
+
+/*11. ANIMACIÓN AL HACER SCROLL
+   Los elementos con la clase "reveal" empiezan invisibles.
+   El JavaScript (funciones.js) les agrega la clase "visible"
+   cuando aparecen en la pantalla, y ahí se muestran.
+   La clase "js" la agrega el JavaScript a <html>; así, si el
+   JavaScript no carga, el contenido igual se ve. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.js .reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+
+/* 12. PANTALLAS PEQUEÑAS (celulares)
+   Estas reglas solo se aplican si la pantalla mide 576px o menos */
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: 260px;
+  }
+
+  .carousel-caption {
+    display: none;
+  }
+}
+
+/* Si la persona tiene activada la opción de "reducir movimiento"
+   en su sistema, se quitan las animaciones */
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .card,
+  .galeria img,
+  .enlace-sitio {
+    transition: none;
+  }
+}

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Amor Eterno: planificación integral de bodas, desde la idea hasta el gran día.">
+    <title>Inicio | Amor Eterno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Fuentes de Google, Bootstrap, íconos y mis estilos (css/estilos.css va al final para poder cambiar a Bootstrap) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&ampfamily=Poppins:wght@300;400;500&amp;display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+  </head>
+  <body data-pagina="index.html">
+    <!-- BARRA DE NAVEGACIÓN (navbar de Bootstrap): menú, lista desplegable y botón de sesión -->
+    <nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="bi bi-gem me-2"></i>Amor Eterno
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Sitios de interés
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="https://www.theknot.com" target="_blank" rel="noopener noreferrer">
+                    The Knot
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="https://www.bodas.net" target="_blank" rel="noopener noreferrer">
+                    Bodas.net
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="https://www.matrimonio.com.co" target="_blank" rel="noopener noreferrer">
+                    Matrimonio.com.co
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="https://www.zankyou.es" target="_blank" rel="noopener noreferrer">
+                    Zankyou
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="https://www.brides.com" target="_blank" rel="noopener noreferrer">
+                    Brides
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="https://www.pinterest.com/search/pins/?q=ideas%20de%20boda" target="_blank" rel="noopener noreferrer">
+                    Pinterest Bodas
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <button class="btn btn-boda btn-sm px-3" id="btnSesion" type="button" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                <i class="bi bi-person-circle me-1"></i>Iniciar sesión
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- CONTENIDO PRINCIPAL de la página -->
+    <main>
+      <!-- SECCIÓN - PORTADA: título principal con dos botones -->
+      <section class="hero d-flex align-items-center text-white">
+        <div class="container text-center py-5">
+          <p class="text-uppercase letra-ancha mb-2">Planificador de bodas</p>
+          <h1 class="display-3 mb-3">Tu boda soñada, sin estrés</h1>
+          <p class="lead mb-4 mx-auto" style="max-width:640px">
+            Organizamos cada detalle de tu matrimonio para que tú solo te encargues de disfrutar el
+            día más especial.
+          </p>
+          <a href="productos.html" class="btn btn-claro btn-lg me-2 mb-2">Ver servicios</a>
+          <a href="contacto.html" class="btn btn-outline-light btn-lg mb-2">Agenda una asesoría</a>
+        </div>
+      </section>
+      <!-- SECCIÓN - BENEFICIOS: tres tarjetas (cards) con ícono -->
+      <section class="seccion">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <h2 class="display-6">¿Por qué elegirnos?</h2>
+            <p class="text-muted">Experiencia, cercanía y atención a los detalles.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4 reveal">
+              <div class="card h-100 border-0 shadow-sm text-center p-4">
+                <div class="icono"><i class="bi bi-calendar-check"></i></div>
+                <h3 class="fs-5">Planificación sin estrés</h3>
+                <p class="text-muted mb-0">
+                  Cronogramas claros y listas de tareas para que disfrutes cada etapa.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 reveal">
+              <div class="card h-100 border-0 shadow-sm text-center p-4">
+                <div class="icono"><i class="bi bi-flower1"></i></div>
+                <h3 class="fs-5">Diseño personalizado</h3>
+                <p class="text-muted mb-0">
+                  Creamos un concepto único: decoración, paleta y ambientación.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 reveal">
+              <div class="card h-100 border-0 shadow-sm text-center p-4">
+                <div class="icono"><i class="bi bi-cash-coin"></i></div>
+                <h3 class="fs-5">Presupuesto bajo control</h3>
+                <p class="text-muted mb-0">
+                  Negociamos con proveedores y cuidamos cada peso de tu inversión.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECCIÓN - CARRUSEL: imágenes que cambian solas -->
+      <section class="seccion seccion-alt">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <h2 class="display-6">Así se ven nuestras bodas</h2>
+            <p class="text-muted">Un adelanto de lo que podemos crear juntos.</p>
+          </div>
+          <!-- CARRUSEL de Bootstrap: indicadores, diapositivas y botones anterior/siguiente -->
+          <div id="carruselInicio" class="carousel slide shadow rounded-4 overflow-hidden" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+              <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+              <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="img/slide1.svg" class="d-block w-100" alt="Ceremonias con encanto">
+                <div class="carousel-caption">
+                  <h3 class="fs-4">Ceremonias con encanto</h3>
+                  <p class="mb-0">Arcos, flores y espacios pensados para el sí quiero.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/slide2.svg" class="d-block w-100" alt="Cada detalle cuenta">
+                <div class="carousel-caption">
+                  <h3 class="fs-4">Cada detalle cuenta</h3>
+                  <p class="mb-0">Desde las argollas hasta la última invitación.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/slide3.svg" class="d-block w-100" alt="Decoración a tu estilo">
+                <div class="carousel-caption">
+                  <h3 class="fs-4">Decoración a tu estilo</h3>
+                  <p class="mb-0">Paletas, texturas y flores que cuentan vuestra historia.</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- SECCIÓN - CÓMO TRABAJAMOS: cuatro pasos -->
+      <section class="seccion">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <h2 class="display-6">Cómo trabajamos</h2>
+            <p class="text-muted">Cuatro pasos para llegar al altar con tranquilidad.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3 reveal">
+              <div class="paso">
+                <span class="numero">1</span>
+                <h3 class="fs-5">Conversamos</h3>
+                <p class="text-muted mb-0">
+                  Conocemos vuestra historia, el estilo y el presupuesto.
+                </p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 reveal">
+              <div class="paso">
+                <span class="numero">2</span>
+                <h3 class="fs-5">Diseñamos</h3>
+                <p class="text-muted mb-0">Proponemos concepto, lugares y proveedores.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 reveal">
+              <div class="paso">
+                <span class="numero">3</span>
+                <h3 class="fs-5">Coordinamos</h3>
+                <p class="text-muted mb-0">Gestionamos reservas, pruebas y cronograma.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 reveal">
+              <div class="paso">
+                <span class="numero">4</span>
+                <h3 class="fs-5">¡Celebramos!</h3>
+                <p class="text-muted mb-0">Estamos en el gran día para que solo disfrutéis.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECCIÓN - TESTIMONIOS: opiniones de parejas -->
+      <section class="seccion seccion-alt">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <h2 class="display-6">Parejas felices</h2>
+            <p class="text-muted">Lo que dicen quienes ya confiaron en nosotros.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4 reveal">
+              <div class="card h-100 border-0 shadow-sm p-4">
+                <i class="bi bi-quote fs-1 text-dorado"></i>
+                <p class="fst-italic">
+                  Nos olvidamos de los nervios: todo salió tal como lo soñamos.
+                </p>
+                <p class="fw-semibold mb-0">— Laura y Andrés</p>
+              </div>
+            </div>
+            <div class="col-md-4 reveal">
+              <div class="card h-100 border-0 shadow-sm p-4">
+                <i class="bi bi-quote fs-1 text-dorado"></i>
+                <p class="fst-italic">
+                  Su equipo cuidó cada detalle y nos ahorró muchísimo tiempo.
+                </p>
+                <p class="fw-semibold mb-0">— Camila y Daniel</p>
+              </div>
+            </div>
+            <div class="col-md-4 reveal">
+              <div class="card h-100 border-0 shadow-sm p-4">
+                <i class="bi bi-quote fs-1 text-dorado"></i>
+                <p class="fst-italic">
+                  La decoración quedó preciosa y el presupuesto se respetó al 100%.
+                </p>
+                <p class="fw-semibold mb-0">— Sofía y Mateo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECCIÓN - SITIOS DE INTERÉS: enlaces externos -->
+      <section class="seccion" id="sitios">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <h2 class="display-6">Sitios de interés</h2>
+            <p class="text-muted">Enlaces externos para inspirarte mientras planeas tu boda.</p>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4 reveal">
+              <a class="enlace-sitio" href="https://www.theknot.com" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right"></i><span><strong>The
+                Knot</strong><br><small class="text-muted">Ideas, listas de tareas y tendencias para
+                bodas</small></span>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <a class="enlace-sitio" href="https://www.bodas.net" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right"></i><span><strong>Bodas.net</strong><br><small class="text-muted">Proveedores
+                e inspiración para tu boda</small></span>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <a class="enlace-sitio" href="https://www.matrimonio.com.co" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right"></i><span><strong>Matrimonio.com.co</strong><br><small class="text-muted">Directorio
+                de proveedores en Colombia</small></span>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <a class="enlace-sitio" href="https://www.zankyou.es" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right"></i><span><strong>Zankyou</strong><br><small class="text-muted">Decoración,
+                consejos y tendencias</small></span>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <a class="enlace-sitio" href="https://www.brides.com" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right"></i><span><strong>Brides</strong><br><small class="text-muted">Moda
+                nupcial y planificación</small></span>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <a class="enlace-sitio" href="https://www.pinterest.com/search/pins/?q=ideas%20de%20boda" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right"></i><span><strong>Pinterest
+                Bodas</strong><br><small class="text-muted">Tableros de inspiración</small></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECCIÓN - LLAMADO A LA ACCIÓN: botón hacia Contáctanos -->
+      <section class="llamado text-center text-white py-5">
+        <div class="container">
+          <h2 class="mb-3">¿Listos para empezar?</h2>
+          <p class="mb-4">Cuéntanos tu idea y te enviamos una propuesta sin compromiso.</p>
+          <a href="contacto.html" class="btn btn-claro btn-lg">Contáctanos</a>
+        </div>
+      </section>
+    </main>
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie pt-5 pb-3">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-5">
+            <h3 class="fs-4"><i class="bi bi-gem me-2"></i>Amor Eterno</h3>
+            <p class="small">
+              Planificamos bodas a la medida de cada pareja: del primer boceto al último baile.
+            </p>
+          </div>
+          <div class="col-6 col-md-3">
+            <h4 class="fs-6 text-uppercase">Navegación</h4>
+            <ul class="list-unstyled small">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="nosotros.html">Sobre Nosotros</a></li>
+              <li><a href="productos.html">Servicios</a></li>
+              <li><a href="contacto.html">Contáctanos</a></li>
+              <li><a href="registro.html">Registro</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-4">
+            <h4 class="fs-6 text-uppercase">Contacto</h4>
+            <ul class="list-unstyled small">
+              <li><i class="bi bi-telephone me-2"></i>+57 300 000 0000</li>
+              <li><i class="bi bi-envelope me-2"></i>contacto@amoreterno.com</li>
+              <li><i class="bi bi-instagram me-2"></i>@amoreterno.bodas</li>
+            </ul>
+          </div>
+        </div>
+        <hr class="opacity-25">
+        <p class="small text-center mb-0">
+          © <span id="anio">2026</span> Amor Eterno. Proyecto académico – Tecnología en Análisis y
+          Desarrollo de Software.
+        </p>
+      </div>
+    </footer>
+    <!-- VENTANA MODAL de inicio de sesión (modal de Bootstrap). Se abre con el botón de la barra de navegación -->
+    <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="tituloLogin" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+          <div class="modal-header border-0 pb-0">
+            <h2 class="modal-title fs-4" id="tituloLogin">Inicio de sesión</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <form id="formLogin" novalidate>
+              <div id="loginError" class="alert alert-danger d-none py-2" role="alert"></div>
+              <div class="mb-3">
+                <label for="loginUsuario" class="form-label">Usuario</label>
+                <input type="text" class="form-control" id="loginUsuario" autocomplete="username" required>
+              </div>
+              <div class="mb-3">
+                <label for="loginClave" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="loginClave" autocomplete="current-password" required>
+              </div>
+              <button type="submit" class="btn btn-boda w-100">Ingresar</button>
+            </form>
+            <p class="small text-center mt-3 mb-1">
+              ¿Aún no tienes cuenta? <a href="registro.html">Regístrate aquí</a>
+            </p>
+            <p class="small text-center text-muted mb-0">
+              Usuario de prueba: <strong>admin</strong> / <strong>Boda2026</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- JAVASCRIPT: primero Bootstrap (para modal, menú y carrusel) y después mi archivo funciones.js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/funciones.js"></script>
+  </body>
+</html>
